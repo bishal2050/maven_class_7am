@@ -1,0 +1,28 @@
+package snapdata.seleniumclasses;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class FirstDay {
+
+	public static void main(String[] args) throws InterruptedException {
+		// TODO Auto-generated method stub
+		WebDriver driver = new ChromeDriver();
+		driver.get("https://demoblaze.com/");// get the url and enter into the url field
+		driver.manage().window().maximize();// maximize the window
+		WebElement nav_login, username_field, password_field, login_button;
+		nav_login = driver.findElement(By.id("login2")); // driver needs to find the element by id and store it in the variable
+		nav_login.click(); // driver needs to click on the element stored in the variable
+		Thread.sleep(3000);
+		username_field = driver.findElement(By.id("loginusername"));
+		username_field.sendKeys("testmorning");
+		password_field = driver.findElement(By.id("loginpassword"));
+		password_field.sendKeys("test123");
+		login_button = driver.findElement(By.xpath("//*[@id=\"logInModal\"]/div/div/div[3]/button[2]"));
+		login_button.click();
+		
+
+	}
+
+}

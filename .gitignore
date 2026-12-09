@@ -1,0 +1,31 @@
+# Maven build output
+target/
+
+# Test reports and generated test output
+test-output/
+
+# Eclipse IDE files
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# VS Code files
+.vscode/
+
+# Java / OS generated files
+*.class
+*.log
+hs_err_pid*
+.DS_Store
+Thumbs.db
+
+# Local environment and credentials
+.env
+*.properties.local
+
+# Downloaded browser files
+downloads/

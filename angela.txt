@@ -5,10 +5,14 @@ class javaname{
 		int d = a/b;
 		System.out.println("Print the division");
 	}
+//this is multiple line
+//this is another line
+my code is here
     public newmultiply (int a, int b){
         int m = a*b;
         System.out.println("Print the multiplication");
     }
+//this is a newline
  public newdivide (int a, int b){
 		int d = a/b;
 		System.out.println("Print the division");

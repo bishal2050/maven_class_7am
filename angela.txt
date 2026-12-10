@@ -3,6 +3,11 @@ package javaclass
 class javaname{
     public newmultiply (int a, int b){
         int m = a*b;
-        System.out.println("Print the multiplication");
+        System.out.println("Print the multiplication "+ m);
+    }
+
+    public newadd(int a, int b){
+        int add = a+b;
+        System.out.println("Print the addition" + add);
     }
 }

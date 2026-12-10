@@ -5,7 +5,9 @@ class javaname{
         int m = a*b;
         System.out.println("Print the multiplication "+ m);
     }
-
+    This is a line of code
+    next line of codew
+    this should be a conflict
     public newadd(int a, int b){
         int add = a+b;
         System.out.println("Print the addition" + add);

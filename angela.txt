@@ -9,6 +9,22 @@ class javaname{
         int m = a*b;
         System.out.println("Print the multiplication");
     }
+ public newdivide (int a, int b){
+		int d = a/b;
+		System.out.println("Print the division");
+	}
+ public newdivide (int a, int b){
+		int d = a/b;
+		System.out.println("Print the division");
+	}
+ public newdivide (int a, int b){
+		int d = a/b;
+		System.out.println("Print the division");
+	}
+ public newdivide (int a, int b){
+		int d = a/b;
+		System.out.println("Print the division");
+	}
 
 
    

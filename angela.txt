@@ -1,14 +1,15 @@
 //this will generate another code
 package javaclass
 class javaname{
+ public newdivide (int a, int b){
+		int d = a/b;
+		System.out.println("Print the division");
+	}
     public newmultiply (int a, int b){
         int m = a*b;
         System.out.println("Print the multiplication");
     }
 
 
-    public newdivide (int a, int b){
-		int d = a/b;
-		System.out.println("Print the division");
-	}
+   
 }

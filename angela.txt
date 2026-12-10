@@ -1,0 +1,8 @@
+//this will generate another code
+package javaclass
+class javaname{
+    public newmultiply (int a, int b){
+        int m = a*b;
+        System.out.println("Print the multiplication");
+    }
+}

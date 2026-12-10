@@ -10,7 +10,14 @@ class javaname{
 my code is here
     public newmultiply (int a, int b){
         int m = a*b;
-        System.out.println("Print the multiplication");
+        System.out.println("Print the multiplication "+ m);
+    }
+    This is a line of code
+    next line of codew
+    this should be a conflict
+    public newadd(int a, int b){
+        int add = a+b;
+        System.out.println("Print the addition" + add);
     }
 //this is a newline
  public newdivide (int a, int b){

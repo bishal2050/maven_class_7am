@@ -1,0 +1,13 @@
+//simple java code with function
+
+package seleniumclasses;
+ import java.util.Scanner;
+ import java.util.Arrays;
+ 
+ class Manshi{
+ 
+ public add(int a, int b){
+  return a+b;
+ }
+ 
+ }

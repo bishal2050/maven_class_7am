@@ -20,6 +20,17 @@ my code is here
         System.out.println("Print the addition" + add);
     }
 //this is a newline
+
+	 public void newsubtract(int a, int b) {
+        int result = a - b;
+        System.out.println("Print the subtraction " + result);
+    }
+
+    public void newpower(int a, int b) {
+        int result = (int) Math.pow(a, b);
+        System.out.println("Print the power " + result);
+    }
+
  public newdivide (int a, int b){
 		int d = a/b;
 		System.out.println("Print the division");

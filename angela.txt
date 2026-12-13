@@ -5,9 +5,15 @@ class javaname{
 		int d = a/b;
 		System.out.println("Print the division");
 	}
+
 	This is the place that we are using as same
 	No new changes will be added here as a function for now
 	This is for conflict testing or managing conflict
+
+	This is a line of code
+	next line of codew
+	this should be a conflict
+
 //this is multiple line
 //this is another line
 my code is here
@@ -22,7 +28,37 @@ my code is here
         int add = a+b;
         System.out.println("Print the addition" + add);
     }
+    
+     public void newmodulus(int a, int b) {
+        if (b == 0) {
+            System.out.println("Cannot calculate modulus by zero");
+            return;
+        }
+
+        int result = a % b;
+        System.out.println("Print the modulus " + result);
+    }
+
+    public void newaverage(int a, int b) {
+        double result = (a + b) / 2.0;
+        System.out.println("Print the average " + result);
+    }
+    
+    
+    
+    
 //this is a newline
+
+	 public void newsubtract(int a, int b) {
+        int result = a - b;
+        System.out.println("Print the subtraction " + result);
+    }
+
+    public void newpower(int a, int b) {
+        int result = (int) Math.pow(a, b);
+        System.out.println("Print the power " + result);
+    }
+
  public newdivide (int a, int b){
 		int d = a/b;
 		System.out.println("Print the division");

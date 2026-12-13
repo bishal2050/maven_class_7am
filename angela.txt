@@ -19,6 +19,25 @@ my code is here
         int add = a+b;
         System.out.println("Print the addition" + add);
     }
+    
+     public void newmodulus(int a, int b) {
+        if (b == 0) {
+            System.out.println("Cannot calculate modulus by zero");
+            return;
+        }
+
+        int result = a % b;
+        System.out.println("Print the modulus " + result);
+    }
+
+    public void newaverage(int a, int b) {
+        double result = (a + b) / 2.0;
+        System.out.println("Print the average " + result);
+    }
+    
+    
+    
+    
 //this is a newline
  public newdivide (int a, int b){
 		int d = a/b;

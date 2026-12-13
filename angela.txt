@@ -5,6 +5,9 @@ class javaname{
 		int d = a/b;
 		System.out.println("Print the division");
 	}
+	This is the place that we are using as same
+	No new changes will be added here as a function for now
+	This is for conflict testing or managing conflict
 //this is multiple line
 //this is another line
 my code is here
